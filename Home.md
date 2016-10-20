@@ -1,5 +1,16 @@
 Welcome to the coursework wiki!
 
+# TODO
+
+next version outline:
+```
+timer_tick()
+{
+    data = get_data_from_mic();
+    update_chart(data);
+}
+```
+
 
 # Some notes on audio vis 
 As a visualizer plays a song file, it reads the audio data in very short time slices (usually less than 20 milliseconds). The visualizer does a Fourier transform on each slice, extracting the frequency components, and updates the visual display using the frequency information.
