@@ -7,7 +7,7 @@
 ```csharp
 private void timer3_Tick(object sender, EventArgs e)
 {
-    DataPoint dp2 = new DataPoint(x, rnd.Next(100));
+    DataPoint dp2 = new DataPoint(x, rnd.Next(100)); // datapoint from (double, double) ????
     chart1.Series[0].Points.RemoveAt(0);
     chart1.Series[0].Points.Add(dp2);
     chart1.ResetAutoValues(); // Add this line.
