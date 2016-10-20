@@ -7,7 +7,7 @@ next version outline:
 timer_tick()
 {
     data = get_data_from_mic();
-    update_chart(data);
+    chart.set_data(data)
 }
 ```
 
