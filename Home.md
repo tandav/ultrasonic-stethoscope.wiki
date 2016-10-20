@@ -11,7 +11,8 @@ timer_tick()
 }
 ```
 
-[c# - naudio record sound from microphone then save - Stack Overflow](http://stackoverflow.com/questions/17982468/naudio-record-sound-from-microphone-then-save)
+- [c# - naudio record sound from microphone then save - Stack Overflow](http://stackoverflow.com/questions/17982468/naudio-record-sound-from-microphone-then-save)
+- <http://stackoverflow.com/questions/15101889/hearing-the-incoming-audio-from-mic>
 
 # Some notes on audio vis 
 As a visualizer plays a song file, it reads the audio data in very short time slices (usually less than 20 milliseconds). The visualizer does a Fourier transform on each slice, extracting the frequency components, and updates the visual display using the frequency information.
