@@ -1,1 +1,1 @@
-Чтобы поменять chart type - заходишь в чарт - collection 2 раза кликаешь и там выбираешь fast line
+Чтобы поменять chart type - заходишь в чарт - collection - series - и там выбираешь fast line
