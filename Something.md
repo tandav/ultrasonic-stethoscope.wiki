@@ -1,4 +1,4 @@
--[Save to WAV](http://stackoverflow.com/questions/17982468/naudio-record-sound-from-microphone-then-save)
+- [Save to WAV](http://stackoverflow.com/questions/17982468/naudio-record-sound-from-microphone-then-save)
 
 # Some notes on audio vis 
 As a visualizer plays a song file, it reads the audio data in very short time slices (usually less than 20 milliseconds). The visualizer does a Fourier transform on each slice, extracting the frequency components, and updates the visual display using the frequency information.
