@@ -5,12 +5,12 @@
 3. [норм сдвиг делают](https://www.youtube.com/watch?v=nHyKfCn3zzM)
 
 ```csharp
-        private void timer3_Tick(object sender, EventArgs e)
-        {
-            DataPoint dp2 = new DataPoint(x, rnd.Next(100));
-            chart1.Series[0].Points.RemoveAt(0);
-            chart1.Series[0].Points.Add(dp2);
-            chart1.ResetAutoValues(); // Add this line.
-            x++;
-        }
+private void timer3_Tick(object sender, EventArgs e)
+{
+    DataPoint dp2 = new DataPoint(x, rnd.Next(100));
+    chart1.Series[0].Points.RemoveAt(0);
+    chart1.Series[0].Points.Add(dp2);
+    chart1.ResetAutoValues(); // Add this line.
+    x++;
+}
 ```
