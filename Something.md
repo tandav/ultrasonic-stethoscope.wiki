@@ -2,6 +2,9 @@
 - [c# - Storing a wav file in an array - Stack Overflow](http://stackoverflow.com/questions/15419446/storing-a-wav-file-in-an-array)
 - [Extreme Realtime Music Visualizer - CodeProject](http://www.codeproject.com/Articles/889410/Extreme-Realtime-Music-Visualizer)
 - [WAV Format](http://soundfile.sapp.org/doc/WaveFormat/)
+- [How to Draw Waveform While Recording Using NAudio and WPF | Assemble Force](http://www.assembleforce.com/2012-07/how-to-draw-waveform-while-recording-using-naudio-and-wpf.h)
+- [.net - Microphone buffer in NAudio C# - Stack Overflow](http://stackoverflow.com/questions/13248500/microphone-buffer-in-naudio-c-sharp)
+- [sampling - Audio samples per second? - Stack Overflow](http://stackoverflow.com/questions/5017367/audio-samples-per-second)
 
 # Some notes on audio vis 
 As a visualizer plays a song file, it reads the audio data in very short time slices (usually less than 20 milliseconds). The visualizer does a Fourier transform on each slice, extracting the frequency components, and updates the visual display using the frequency information.
