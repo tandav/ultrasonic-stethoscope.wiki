@@ -16,3 +16,8 @@ One characteristic of frequency-component-based visualizers is that they don't o
 ## Help
 - `Form1()` - called when Form1 Created
 - `Form1_Load()` - called when Loaded (don't use this)
+
+---
+Младший значащий разряд (МЗР)
+Least significant bit (LSB)
+Минимальное входное напряжение разрешаемое АЦП. Для АЦП с числом N значащих разрядов в выходном регистре значение МЗР равно отношению максимального размаха входного напряжения АЦП к 2N. Измеряется в [В]
