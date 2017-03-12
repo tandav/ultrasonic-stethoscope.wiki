@@ -7,6 +7,9 @@
 Least significant bit (LSB)
 Минимальное входное напряжение разрешаемое АЦП. Для АЦП с числом N значащих разрядов в выходном регистре значение МЗР равно отношению максимального размаха входного напряжения АЦП к 2N. Измеряется в [В]
 
+---
+When work with Rudshell API, make sure to put dll in bin/Debug folder. Как бы колхоз, но пока пока нет времени разбираться, как нормально ссылку на dll сделать. (ну я пытался часа 2, но ain succes)
+
 # Links
 - [Rsh API: Документация по программированию устройств ЗАО "Руднев-Шиляев"](http://www.rudshel.ru/soft/SDK2/Doc/CPP_USER_RU/html/index.html)
 - [ЛА-н10-12USB(-У)](http://www.rudshel.ru/show.php?dev=14)
