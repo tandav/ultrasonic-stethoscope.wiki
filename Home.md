@@ -12,5 +12,5 @@ When work with Rudshell API, make sure to put dll in bin/Debug folder. Как б
 
 # Links
 - [Rsh API: Документация по программированию устройств ЗАО "Руднев-Шиляев"](http://www.rudshel.ru/soft/SDK2/Doc/CPP_USER_RU/html/index.html)
-- [ЛА-н10-12USB(-У)](http://www.rudshel.ru/show.php?dev=14)
-- [Rudshel ADC ЛА-н10-12USB(-У) PDF Docs](https://www.dropbox.com/s/a6uxxe81noef8vm/LA-n10-12USB%28y%29.pdf?dl=0)
+- [ADC ЛА-н10-12USB(-У)](http://www.rudshel.ru/show.php?dev=14)
+- [Rudshel ADC Docs [PDF]](https://www.dropbox.com/s/a6uxxe81noef8vm/LA-n10-12USB%28y%29.pdf?dl=0)
