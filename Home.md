@@ -30,6 +30,16 @@ if (st != RSH_API.SUCCESS) return SayGoodBye(st);
 st = device.GetData(userBufferD);	
 if (st != RSH_API.SUCCESS) return SayGoodBye(st);
 ```
+
+---
+
+MIND = BLOWN, Enlightenment
+
+This ADC is not capable of persistent data acquisition mode. Теперь понятно, почему все так стремно работало. По сути нужно каждый раз делать start / stop. So there will be artifacts in signal waveform.
+
+![is-capable-of-persistent-mode](https://cloud.githubusercontent.com/assets/5549677/23857660/08bfad8a-080f-11e7-85a7-018390d1c680.PNG)
+
+---
 ### Links
 - [Rsh API: Документация по программированию устройств ЗАО "Руднев-Шиляев"](http://www.rudshel.ru/soft/SDK2/Doc/CPP_USER_RU/html/index.html)
 - [ADC ЛА-н10-12USB(-У)](http://www.rudshel.ru/show.php?dev=14)
