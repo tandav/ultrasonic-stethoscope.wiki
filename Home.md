@@ -48,6 +48,8 @@ string libname;
 st = device.Get(RSH_GET.LIBRARY_FILENAME, out libname);
 Console.WriteLine("Library Name: {0:d}", libname);
 ```
+
+Плюс там такие варики иногда бывают `uint caps = (uint)RSH_CAPS.SOFT_GATHERING_IS_AVAILABLE;`
 ---
 ### Links
 - [Rsh API: Документация по программированию устройств ЗАО "Руднев-Шиляев"](http://www.rudshel.ru/soft/SDK2/Doc/CPP_USER_RU/html/index.html)
