@@ -5,6 +5,6 @@
 
 ```cs
 MIN_FREQUENCY   = 1250000;
-MAX_FREQUENCY   = 80000000;
-MAX_BUFFER_SIZE = 524288; // = 2^19 уверенность 90%
+MAX_FREQUENCY   = 80000000; // 8.0e+7
+MAX_BUFFER_SIZE = 524288;   // = 2^19 уверенность 90%
 ```
