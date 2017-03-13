@@ -1,4 +1,5 @@
 # Some help notes
+## Rudshel ADC Stuff
 - `Form1()` - called when Form1 Created
 - `Form1_Load()` - called when Loaded (don't use this)
 
@@ -14,6 +15,14 @@ Least significant bit (LSB)
 ---
 When work with Rudshell API, make sure to put dll in bin/Debug folder. Как бы колхоз, но пока пока нет времени разбираться, как нормально ссылку на dll сделать. (ну я пытался часа 2, но ain succes)
 
+---
+Когда юзаешь `short` - данные придут в мзр, когда `double` - в вольтах. ([отсюда](http://www.rudshel.ru/soft/SDK2/Doc/CPP_USER_RU/html/struct_i_rsh_device.html#a5fe82265d052163e34a1ffab4fec1c6d))
+```cs
+//Буфер с данными в мзр.
+short[] userBuffer = new short[p.bufferSize * activeChanNumber]; 
+//Буфер с данными в вольтах.
+double[] userBufferD = new double[p.bufferSize * activeChanNumber]; 
+```
 # Links
 - [Rsh API: Документация по программированию устройств ЗАО "Руднев-Шиляев"](http://www.rudshel.ru/soft/SDK2/Doc/CPP_USER_RU/html/index.html)
 - [ADC ЛА-н10-12USB(-У)](http://www.rudshel.ru/show.php?dev=14)
