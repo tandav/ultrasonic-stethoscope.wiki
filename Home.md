@@ -23,7 +23,7 @@ short[] userBuffer = new short[p.bufferSize * activeChanNumber];
 //Буфер с данными в вольтах.
 double[] userBufferD = new double[p.bufferSize * activeChanNumber]; 
 ```
-# Links
+### Links
 - [Rsh API: Документация по программированию устройств ЗАО "Руднев-Шиляев"](http://www.rudshel.ru/soft/SDK2/Doc/CPP_USER_RU/html/index.html)
 - [ADC ЛА-н10-12USB(-У)](http://www.rudshel.ru/show.php?dev=14)
 - [Rudshel ADC Docs [PDF]](https://www.dropbox.com/s/a6uxxe81noef8vm/LA-n10-12USB%28y%29.pdf?dl=0)
