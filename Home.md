@@ -1,8 +1,11 @@
 # Some help notes
-## Rudshel ADC Stuff
+## General Tips
 - `Form1()` - called when Form1 Created
-- `Form1_Load()` - called when Loaded (don't use this)
+- `Form1_Load()` - called when Loaded (don't use this?)
 
+Use `array.Average()` method.
+
+## Rudshel ADC Stuff
 ---
 Младший значащий разряд (МЗР)
 Least significant bit (LSB)
