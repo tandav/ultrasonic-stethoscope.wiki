@@ -40,6 +40,15 @@ This ADC is not capable of persistent data acquisition mode. Теперь пон
 ![is-capable-of-persistent-mode](https://cloud.githubusercontent.com/assets/5549677/23857660/08bfad8a-080f-11e7-85a7-018390d1c680.PNG)
 
 ---
+
+Когда делаешь такие запросы инфы - смотри чтобы переменная куда пишешь была нужного типа (`string, int, uint` - смотри в документации)
+
+```cs
+string libname;
+st = device.Get(RSH_GET.LIBRARY_FILENAME, out libname);
+Console.WriteLine("Library Name: {0:d}", libname);
+```
+---
 ### Links
 - [Rsh API: Документация по программированию устройств ЗАО "Руднев-Шиляев"](http://www.rudshel.ru/soft/SDK2/Doc/CPP_USER_RU/html/index.html)
 - [ADC ЛА-н10-12USB(-У)](http://www.rudshel.ru/show.php?dev=14)
