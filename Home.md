@@ -22,6 +22,13 @@ When work with Rudshell API, make sure to put dll in bin/Debug folder. Как б
 short[] userBuffer = new short[p.bufferSize * activeChanNumber]; 
 //Буфер с данными в вольтах.
 double[] userBufferD = new double[p.bufferSize * activeChanNumber]; 
+
+//Получаем буфер с данными.
+st = device.GetData(userBuffer);	
+if (st != RSH_API.SUCCESS) return SayGoodBye(st);
+//Получаем буфер с данными. В этом буфере будут те же самые данные, но преобразованные в вольты.
+st = device.GetData(userBufferD);	
+if (st != RSH_API.SUCCESS) return SayGoodBye(st);
 ```
 ### Links
 - [Rsh API: Документация по программированию устройств ЗАО "Руднев-Шиляев"](http://www.rudshel.ru/soft/SDK2/Doc/CPP_USER_RU/html/index.html)
