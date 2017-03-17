@@ -2,19 +2,9 @@
 ## General Tips
 - `Form1()` - called when Form1 Created
 - `Form1_Load()` - called when Loaded (don't use this?)
-
-Use `array.Average()` method.
+- Use `array.Average()` method.
 
 ## Rudshel ADC Stuff
----
-Младший значащий разряд (МЗР)
-Least significant bit (LSB)
-Минимальное входное напряжение разрешаемое АЦП. Для АЦП с числом N значащих разрядов в выходном регистре значение МЗР равно отношению максимального размаха входного напряжения АЦП к 2N. Измеряется в [В]
-
----
-
-12 разрядов: `2^12 = 4096` значений по вертикали.
-
 ---
 When work with Rudshell API, make sure to put dll in bin/Debug folder. Как бы колхоз, но пока пока нет времени разбираться, как нормально ссылку на dll сделать. (ну я пытался часа 2, но ain succes)
 
@@ -53,6 +43,7 @@ Console.WriteLine("Library Name: {0:d}", libname);
 ```
 
 Плюс там такие варики иногда бывают `uint caps = (uint)RSH_CAPS.SOFT_GATHERING_IS_AVAILABLE;`
+
 ---
 ### Links
 - [Rsh API: Документация по программированию устройств ЗАО "Руднев-Шиляев"](http://www.rudshel.ru/soft/SDK2/Doc/CPP_USER_RU/html/index.html)
