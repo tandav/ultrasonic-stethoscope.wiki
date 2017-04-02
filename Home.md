@@ -5,6 +5,7 @@
 - Use `array.Average()` method.
 
 ## Rudshel ADC Stuff
+![adc](https://cloud.githubusercontent.com/assets/5549677/24586244/890d0614-17a4-11e7-9e1c-1547d653e5aa.png)
 ---
 When work with Rudshell API, make sure to put dll in bin/Debug folder. Как бы колхоз, но пока пока нет времени разбираться, как нормально ссылку на dll сделать. (ну я пытался часа 2, но ain succes)
 
