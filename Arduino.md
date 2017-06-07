@@ -11,3 +11,7 @@
 Потом короче можно изучать как не через COM, а через native-USB.
  через python / visual studio plot chart from COM-port
 	- Ну и потом from native-usb
+
+---
+
+My app based on https://gist.github.com/pklaus/5921022
